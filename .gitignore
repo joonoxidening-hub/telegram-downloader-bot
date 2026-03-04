@@ -1,0 +1,6 @@
+downloads/
+venv/
+bot_database.db
+.env
+__pycache__/
+*.pyc
